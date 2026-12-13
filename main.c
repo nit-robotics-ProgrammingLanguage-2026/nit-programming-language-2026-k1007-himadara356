@@ -17,6 +17,7 @@ int main(void)
     {
         scanf("%d %d", &arr[i].id, &arr[i].score);
     }
+     /* TODO: score 降順、同点時は id 昇順で並べ替えて id:score を出力 */
      for (i = 0; i < n; i++)
          {
              for(j=i;j<n;j++)
@@ -34,7 +35,6 @@ int main(void)
          printf("%d",arr[i].id);
         printf(":%d\n",arr[i].score);
     }  
-    /* TODO: score 降順、同点時は id 昇順で並べ替えて id:score を出力 */
 
     return 0;
 }
