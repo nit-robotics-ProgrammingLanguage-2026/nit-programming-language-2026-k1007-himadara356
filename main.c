@@ -28,6 +28,12 @@ int main(void)
                          arr[i]=arr[j];
                          arr[j]= l;
                      }
+                     else if(arr[i].score==arr[j].score&&arr[i].id>arr[j].id)
+                             {
+                            l = arr[j];
+                         arr[j]=arr[i];
+                         arr[i]= l;
+                             }
                  }
          }
     for (i = 0; i < n; i++)
