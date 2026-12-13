@@ -9,13 +9,31 @@ int main(void)
 {
     int n;
     Record arr[20];
+    Record l;
+    int i , j;
     if (scanf("%d", &n) != 1) return 0;
 
-    for (int i = 0; i < n; i++)
+    for (i = 0; i < n; i++)
     {
         scanf("%d %d", &arr[i].id, &arr[i].score);
     }
-
+     for (i = 0; i < n; i++)
+         {
+             for(j=i;j<n;j++)
+                 {
+                     if(arr[i].score>arr[j].score)
+                     {
+                         l = arr[i];
+                         arr[i]=arr[j];
+                         arr[j]= l;
+                     }
+                 }
+         }
+    for (i = 0; i < n; i++)
+    {
+         printf("%d",arr[i].id);
+        printf(":%d\n",arr[i].score);
+    }  
     /* TODO: score 降順、同点時は id 昇順で並べ替えて id:score を出力 */
 
     return 0;
