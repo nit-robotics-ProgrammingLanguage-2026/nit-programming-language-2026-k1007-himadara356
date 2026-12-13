@@ -22,7 +22,7 @@ int main(void)
          {
              for(j=i;j<n;j++)
                  {
-                     if(arr[i].score>arr[j].score)
+                     if(arr[i].score<arr[j].score)
                      {
                          l = arr[i];
                          arr[i]=arr[j];
